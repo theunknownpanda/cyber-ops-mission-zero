@@ -1,0 +1,8 @@
+{
+  "id":"./","name":"CYBER OPS: MISSION ZERO","short_name":"Mission Zero",
+  "description":"Offline-first cybersecurity awareness training with mastery-based progression.",
+  "start_url":"./","scope":"./","display":"standalone","orientation":"any",
+  "background_color":"#071522","theme_color":"#071522",
+  "categories":["education","games","security"],
+  "icons":[{"src":"./icons/mission-zero.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
