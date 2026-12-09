@@ -1,4 +1,4 @@
-const CACHE_NAME='mission-zero-shell-v1';
+const CACHE_NAME='mission-zero-shell-v2';
 const CORE=['./','./index.html','./manifest.webmanifest','./icons/mission-zero.svg','./icons/apple-touch-icon.svg'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE_NAME);await c.addAll(CORE.map(p=>new URL(p,self.registration.scope).href));await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('mission-zero-shell-')&&k!==CACHE_NAME).map(k=>caches.delete(k)));await self.clients.claim()})()));
